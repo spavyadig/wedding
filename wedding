@@ -1,0 +1,255 @@
+<section class="sim-wedding-site">
+  <aside class="sim-sidebar">
+    <div class="plumbob"></div>
+    <a>🏠<span>Home</span></a>
+    <a>💜<span>Our Story</span></a>
+    <a>📋<span>Details</span></a>
+    <a>🍽️<span>Food</span></a>
+    <a>👥<span>RSVP</span></a>
+  </aside>
+
+  <main class="sim-main">
+    <section class="sim-hero">
+      <div>
+        <h1>Marc & Savannah’s Wedding</h1>
+        <p>Let’s plumbob together forever. 💚</p>
+      </div>
+    </section>
+
+    <div class="sim-grid">
+      <div class="sim-card story">
+        <h2>💜 Our Love Story</h2>
+        <p><strong>2016:</strong> The Meet Cute</p>
+        <p><strong>2019:</strong> Our First Adventure</p>
+        <p><strong>2022:</strong> Moved In Together</p>
+        <p><strong>2024:</strong> She Said Yes!</p>
+        <p><strong>2027:</strong> Forever Starts Here</p>
+      </div>
+
+      <div class="sim-card details">
+        <h2>📋 Event Details</h2>
+        <p><strong>Date:</strong> Saturday, October 16, 2027</p>
+        <p><strong>Ceremony:</strong> 4:00 PM</p>
+        <p><strong>Reception:</strong> 6:00 PM</p>
+        <p><strong>Location:</strong> Virginia Beach, VA</p>
+        <p><strong>Attire:</strong> Semi-Formal</p>
+      </div>
+
+      <div class="sim-card rsvp">
+        <h2>💚 Plumbob Us In!</h2>
+        <p>We hope you can join us for our big day.</p>
+        <button>Yes, I’ll Be There!</button>
+        <button class="outline">Add to Calendar</button>
+      </div>
+
+      <div class="sim-card accommodations">
+        <h2>🏡 Accommodations</h2>
+        <div class="hotel-row">
+          <span>Hilton Virginia Beach</span>
+          <span>💚💚💚💚</span>
+        </div>
+        <div class="hotel-row">
+          <span>The Cavalier</span>
+          <span>💚💚💚💚💚</span>
+        </div>
+        <div class="hotel-row">
+          <span>Oceanfront Rentals</span>
+          <span>💚💚💚💚</span>
+        </div>
+        <button class="outline">View More Options</button>
+      </div>
+
+      <div class="sim-card food">
+        <h2>🍽️ Food Choices</h2>
+        <p>Help us plan the perfect menu.</p>
+        <div class="food-options">
+          <span>🥩 Steak</span>
+          <span>🍗 Chicken</span>
+          <span>🐟 Fish</span>
+          <span>🥗 Vegetarian</span>
+          <span>🍅 Vegan</span>
+          <span>🥛 Allergies</span>
+        </div>
+        <button>Cast Your Vote</button>
+      </div>
+
+      <div class="sim-card timeline">
+        <h2>💒 Wedding Timeline</h2>
+        <div class="timeline-line">
+          <span>4:00<br>Ceremony</span>
+          <span>4:30<br>Photos</span>
+          <span>5:30<br>Cocktail Hour</span>
+          <span>6:00<br>Reception</span>
+          <span>7:30<br>Dancing</span>
+          <span>9:30<br>Cake</span>
+        </div>
+      </div>
+    </div>
+  </main>
+</section>
+
+<style>
+.sim-wedding-site {
+  display: flex;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #cfefff, #f7fff2);
+  font-family: Arial, sans-serif;
+  color: #1f3b2c;
+}
+
+.sim-sidebar {
+  width: 95px;
+  background: rgba(255,255,255,.92);
+  border-radius: 0 24px 24px 0;
+  padding: 25px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+  box-shadow: 0 8px 30px rgba(0,0,0,.12);
+}
+
+.sim-sidebar a {
+  text-align: center;
+  font-size: 26px;
+  text-decoration: none;
+  color: #244b82;
+  cursor: pointer;
+}
+
+.sim-sidebar span {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  margin-top: 5px;
+  text-transform: uppercase;
+}
+
+.plumbob {
+  width: 34px;
+  height: 54px;
+  background: linear-gradient(#7dff42, #1fa32f);
+  clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+}
+
+.sim-main {
+  flex: 1;
+  padding: 30px;
+}
+
+.sim-hero {
+  height: 360px;
+  border-radius: 22px;
+  background: linear-gradient(rgba(0,0,0,.15), rgba(0,0,0,.35)),
+    url("YOUR-HERO-IMAGE.jpg") center/cover;
+  display: flex;
+  align-items: flex-end;
+  padding: 45px;
+  color: white;
+  box-shadow: 0 12px 35px rgba(0,0,0,.18);
+}
+
+.sim-hero h1 {
+  font-size: 52px;
+  line-height: 1;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.sim-hero p {
+  font-size: 22px;
+}
+
+.sim-grid {
+  margin-top: 24px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.sim-card {
+  background: rgba(255,255,255,.92);
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 8px 25px rgba(0,0,0,.1);
+  border: 2px solid rgba(92, 173, 69, .18);
+}
+
+.sim-card h2 {
+  margin-top: 0;
+  color: #2f8b35;
+  text-transform: uppercase;
+  font-size: 22px;
+}
+
+button {
+  background: linear-gradient(#6ac744, #2f8b35);
+  color: white;
+  border: none;
+  padding: 14px 22px;
+  border-radius: 8px;
+  font-weight: 800;
+  text-transform: uppercase;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button.outline {
+  background: white;
+  color: #2f8b35;
+  border: 2px solid #2f8b35;
+  margin-left: 8px;
+}
+
+.hotel-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #e4eee0;
+}
+
+.food-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin: 15px 0;
+}
+
+.timeline {
+  grid-column: span 3;
+}
+
+.timeline-line {
+  display: flex;
+  justify-content: space-between;
+  border-top: 4px solid #58ad45;
+  padding-top: 18px;
+  text-align: center;
+  font-weight: 700;
+}
+
+@media (max-width: 900px) {
+  .sim-wedding-site {
+    flex-direction: column;
+  }
+
+  .sim-sidebar {
+    width: auto;
+    flex-direction: row;
+    border-radius: 0;
+    justify-content: center;
+  }
+
+  .sim-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .timeline {
+    grid-column: span 1;
+  }
+
+  .sim-hero h1 {
+    font-size: 36px;
+  }
+}
+</style>
